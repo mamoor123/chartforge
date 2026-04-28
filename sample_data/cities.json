@@ -1,0 +1,12 @@
+[
+  {"city": "New York", "population": 8336817, "area_sq_mi": 302.6, "state": "NY", "founded": 1624},
+  {"city": "Los Angeles", "population": 3979576, "area_sq_mi": 468.7, "state": "CA", "founded": 1781},
+  {"city": "Chicago", "population": 2693976, "area_sq_mi": 227.6, "state": "IL", "founded": 1833},
+  {"city": "Houston", "population": 2320268, "area_sq_mi": 671.7, "state": "TX", "founded": 1836},
+  {"city": "Phoenix", "population": 1680992, "area_sq_mi": 518.0, "state": "AZ", "founded": 1867},
+  {"city": "Philadelphia", "population": 1603797, "area_sq_mi": 134.2, "state": "PA", "founded": 1682},
+  {"city": "San Antonio", "population": 1547253, "area_sq_mi": 505.0, "state": "TX", "founded": 1718},
+  {"city": "San Diego", "population": 1423851, "area_sq_mi": 325.2, "state": "CA", "founded": 1769},
+  {"city": "Dallas", "population": 1343573, "area_sq_mi": 340.5, "state": "TX", "founded": 1841},
+  {"city": "Austin", "population": 978908, "area_sq_mi": 322.5, "state": "TX", "founded": 1839}
+]
